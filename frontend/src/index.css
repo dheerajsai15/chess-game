@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --color-ebony: #0c0b0a;
+  --color-ivory: #f7f4ed;
+  --color-cream: #e8e2d6;
+  --color-gold: #b8954f;
+  --color-gold-dim: rgba(184, 149, 79, 0.4);
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Outfit", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-ebony);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
